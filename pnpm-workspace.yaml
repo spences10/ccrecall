@@ -1,7 +1,7 @@
 minimumReleaseAge: 2880
 
 overrides:
-  vite@*: npm:@voidzero-dev/vite-plus-core@8.3.8001
+  vite@*: npm:@voidzero-dev/vite-plus-core@8.4.0
 
 minimumReleaseAgeExclude:
   - vite-plus
